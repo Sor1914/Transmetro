@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Sistema Transmetro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="login-body">
+  <main class="login-contenedor">
+    <section class="login-tarjeta">
+      <img src="assets/logo.svg" alt="Logo Sistema Transmetro" class="login-logo">
+      <h1>Inicio de sesión</h1>
+      <p>Ingrese sus credenciales para acceder al sistema.</p>
+      <form id="formularioLogin">
+        <label>Usuario</label>
+        <input type="text" id="usuario" value="admin" required>
+        <label>Contraseña</label>
+        <input type="password" id="contrasena" value="admin123" required>
+        <button type="submit">Ingresar</button>
+      </form>
+      <div id="mensajeLogin" class="mensaje"></div>
+    </section>
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>

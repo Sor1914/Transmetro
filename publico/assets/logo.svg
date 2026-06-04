@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="72" viewBox="0 0 240 72">
+  <rect width="240" height="72" rx="12" fill="#ffffff"/>
+  <circle cx="36" cy="36" r="24" fill="#77c800"/>
+  <path d="M24 36h24M36 24v24" stroke="#003b73" stroke-width="7" stroke-linecap="round"/>
+  <text x="72" y="33" font-family="Arial" font-size="24" font-weight="800" fill="#003b73">Transmetro</text>
+  <text x="73" y="52" font-family="Arial" font-size="12" font-weight="700" fill="#77c800">Sistema de Gestión</text>
+</svg>

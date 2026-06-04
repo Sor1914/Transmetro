@@ -1,0 +1,15 @@
+{
+  "name": "transmetro-mvp",
+  "version": "1.0.0",
+  "description": "Sistema MVP de gestión del Transmetro para proyecto universitario",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js",
+    "dev": "node servidor.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.9.1",
+    "express": "^4.18.3",
+    "express-session": "^1.18.0"
+  }
+}
